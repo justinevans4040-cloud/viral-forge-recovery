@@ -1,0 +1,23 @@
+# ViralForge Brothers - Python Dependencies
+# Install with: pip install -r REQUIREMENTS.txt
+
+# Voice Generation
+piper-tts>=1.2.0
+xtts-v2>=1.0.0
+scipy>=1.10.0
+
+# Image Generation Support
+diffusers>=0.21.0
+transformers>=4.30.0
+torch>=2.0.0
+
+# Video Processing
+ffmpeg-python>=0.2.1
+opencv-python>=4.8.0
+pillow>=10.0.0
+
+# Utilities
+numpy>=1.24.0
+pyyaml>=6.0
+requests>=2.31.0
+python-dotenv>=1.0.0

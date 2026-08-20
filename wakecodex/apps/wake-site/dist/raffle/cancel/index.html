@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Raffle Entry — Canceled</title>
+    <meta name="robots" content="noindex,nofollow" />
+    <style>
+      :root {
+        --bg: #07070b;
+        --panel: rgba(12, 12, 18, 0.78);
+        --line: rgba(245, 158, 11, 0.22);
+        --ember: #f59e0b;
+        --text: #f4f4f5;
+        --muted: rgba(244, 244, 245, 0.7);
+        --radius: 20px;
+      }
+      * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+      body {
+        min-height: 100vh;
+        background: radial-gradient(circle at 20% 10%, rgba(245, 158, 11, 0.12), transparent 40%),
+          radial-gradient(circle at 80% 20%, rgba(120, 53, 15, 0.18), transparent 35%),
+          radial-gradient(circle at 50% 90%, rgba(63, 63, 70, 0.18), transparent 45%),
+          var(--bg);
+        color: var(--text);
+        font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji",
+          "Segoe UI Emoji";
+      }
+      .wrap {
+        max-width: 900px;
+        margin: 0 auto;
+        padding: 28px 18px 48px;
+      }
+      .top {
+        display: flex;
+        gap: 12px;
+        align-items: center;
+        justify-content: space-between;
+        padding: 18px 18px;
+        border: 1px solid rgba(63, 63, 70, 0.5);
+        border-radius: 999px;
+        background: rgba(9, 9, 12, 0.65);
+        backdrop-filter: blur(14px);
+        box-shadow: 0 0 0 1px rgba(245, 158, 11, 0.06), 0 20px 80px rgba(0, 0, 0, 0.55);
+      }
+      .brand {
+        font-weight: 950;
+        text-transform: uppercase;
+        letter-spacing: 0.16em;
+        font-size: 12px;
+      }
+      .hero {
+        margin-top: 22px;
+        border-radius: var(--radius);
+        border: 1px solid rgba(63, 63, 70, 0.55);
+        background: linear-gradient(180deg, rgba(24, 24, 27, 0.55), rgba(9, 9, 12, 0.72));
+        backdrop-filter: blur(16px);
+        padding: 22px;
+        box-shadow: 0 0 0 1px rgba(245, 158, 11, 0.06), 0 26px 90px rgba(0, 0, 0, 0.58);
+      }
+      h1 {
+        font-size: clamp(24px, 4vw, 40px);
+        letter-spacing: 0.02em;
+        text-transform: uppercase;
+        font-weight: 950;
+        line-height: 1.08;
+      }
+      .sub {
+        margin-top: 10px;
+        color: var(--muted);
+        max-width: 72ch;
+        line-height: 1.7;
+      }
+      .row {
+        margin-top: 16px;
+        display: flex;
+        gap: 10px;
+        flex-wrap: wrap;
+      }
+      .btn {
+        position: relative;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 10px;
+        padding: 12px 18px;
+        border-radius: 16px;
+        border: 1px solid rgba(63, 63, 70, 0.7);
+        background: rgba(9, 9, 12, 0.68);
+        color: var(--text);
+        text-decoration: none;
+        font-weight: 900;
+        text-transform: uppercase;
+        letter-spacing: 0.14em;
+        font-size: 11px;
+        transition: 200ms ease;
+        overflow: hidden;
+      }
+      .btn.primary {
+        border-color: rgba(245, 158, 11, 0.38);
+        background: rgba(245, 158, 11, 0.96);
+        color: #0b0b10;
+      }
+      .btn:hover {
+        transform: translateY(-1px);
+        border-color: rgba(245, 158, 11, 0.35);
+        box-shadow: 0 0 0 1px rgba(245, 158, 11, 0.14), 0 0 32px rgba(245, 158, 11, 0.12);
+      }
+      .panel {
+        margin-top: 16px;
+        border-radius: 18px;
+        border: 1px solid rgba(63, 63, 70, 0.55);
+        background: rgba(9, 9, 12, 0.62);
+        padding: 16px;
+      }
+      .panel h2 {
+        font-size: 14px;
+        text-transform: uppercase;
+        letter-spacing: 0.14em;
+      }
+      .panel p {
+        margin-top: 10px;
+        color: var(--muted);
+        line-height: 1.65;
+      }
+      code {
+        font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+        font-size: 12px;
+        color: rgba(245, 158, 11, 0.9);
+      }
+    </style>
+  </head>
+  <body>
+    <div class="wrap">
+      <div class="top">
+        <div class="brand">WAKE — Raffle</div>
+        <a class="btn" href="/" rel="noopener">Back to WAKE</a>
+      </div>
+
+      <section class="hero">
+        <h1>Checkout canceled</h1>
+        <p class="sub">No charge was made. If you still want in, you can try again.</p>
+
+        <div class="row">
+          <a class="btn primary" href="/raffle/index.html" rel="noopener">Back to raffle</a>
+          <a class="btn" href="/forgefront-systems/index.html" rel="noopener">ForgeFront Systems</a>
+        </div>
+
+        <div class="panel">
+          <h2>Having trouble?</h2>
+          <p>
+            If Stripe blocked the attempt or your bank declined, retry once on Wi‑Fi or a different card. Reference:
+            <code>/raffle/cancel/</code>
+          </p>
+        </div>
+      </section>
+    </div>
+  </body>
+</html>
